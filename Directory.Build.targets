@@ -1,0 +1,7 @@
+<Project>
+
+  <PropertyGroup Condition="'$(ProjectIsInDocs)' == 'true'">
+    <RunArguments>$([System.String]::Copy('$(RunArguments)').Replace('--ClientApps:app:PathPrefix &quot;&quot;', '--ClientApps:app:PathPrefix &quot;/Blazor.BrowserExtension&quot;'))</RunArguments>
+  </PropertyGroup>
+
+</Project>
